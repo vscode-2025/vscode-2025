@@ -24,4 +24,4 @@ Applied AI and LLM evaluation · Financial services analytics · Customer and pr
 
 ## Let's Connect
 
-I'm always interested in thoughtful conversations about analytics and applied AI. Add your LinkedIn and email links here when you're ready to share them.
+I'm open to conversations about data analytics, applied AI, and decision intelligence. Feel free to connect with me here on GitHub.
